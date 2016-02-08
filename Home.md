@@ -5,7 +5,7 @@ I'm excited to _really_ get started on the update and redesign of the Arcade Cre
 One of the excellent advantages to using Github is that everyone can "fork" (copy) the project, make individual changes on their own version of the site, and then submit the changes for everyone to assess. If we like them, we will adopt the changes into the main version of the site. 
 
 [This guide] (https://guides.github.com/activities/hello-world/) will give you a good intro to Github and it's basic functionality.
-For a more in-depth walkthrough, this is a good [video].(http://www.youtube.com/watch?v=U8GBXvdmHT4&spfreload=10%20Message%3A%20JSON%20Parse%20error%3A%20Unexpected%20EOF%20(url%3A%20http%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DU8GBXvdmHT4))
+For a more in-depth walkthrough, this is a good [video](http://www.youtube.com/watch?v=U8GBXvdmHT4&spfreload=10%20Message%3A%20JSON%20Parse%20error%3A%20Unexpected%20EOF%20(url%3A%20http%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DU8GBXvdmHT4)).
 
 
 ***
