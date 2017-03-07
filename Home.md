@@ -17,6 +17,3 @@ Other Resources:
 
 
 • Some of you have been taking HTML courses online. [Khan Academy](http://www.khanacademy.org)(no HTML course though), [Codecademy](http://www.codecademy.com), and [Codeschool](https://www.codeschool.com) are all good options. I've done the Codecademy courses and I'm looking at working through Codeschool as well. 
-
-
-• [Tuts+](www.tutsplus.com), particularly their Web Design and Code/Web Development tutorials, is a great site, but some of their content can be a little advanced. They frequently cover one feature or idea in their articles, rather than introducing basic web design concepts (although you can find those as well).
